@@ -27,7 +27,7 @@
 <body>
 <main>
 <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-<p class="muted">Asky mobil uygulaması · Son güncelleme: 15 Aralık 2026</p>
+<p class="muted">Asky mobil uygulaması · Son güncelleme: 21 Aralık 2026</p>
 
 <p>Bu metin, Asky uygulamasını kullanırken hangi kişisel verilerinin işlendiğini, neden işlendiğini, kimlerle paylaşıldığını ve haklarını anlatır. 6698 sayılı Kişisel Verilerin Korunması Kanunu (&quot;KVKK&quot;) madde 10 kapsamındaki aydınlatma yükümlülüğü de bu metinle yerine getirilir.</p>
 
@@ -43,6 +43,7 @@
 <tbody>
 <tr><td>E-posta adresi ve şifre (şifre geri çevrilemez biçimde saklanır)</td><td>Hesabını oluşturmak ve giriş yapmanı sağlamak</td></tr>
 <tr><td>Kıyafet fotoğrafların (orijinal, arka planı silinmiş hâli ve istersen stüdyo görünümü) ve kıyafet bilgileri (kategori, renk, desen, kumaş, isteğe bağlı marka vb.)</td><td>Dijital dolabını oluşturmak, kıyafetlerini otomatik tanımak, kombin önermek</td></tr>
+<tr><td>Üzerimde Dene için yüklediğin boy fotoğrafı ve üretilen deneme görselleri (sadece bu özelliği kullanırsan)</td><td>Seçtiğin kombini senin fotoğrafının üzerinde göstermek</td></tr>
 <tr><td>Kombinlerin, beğendiğin/beğenmediğin kombinler, &quot;Giydim&quot; kayıtların, çamaşır durumu</td><td>Önerileri sana göre iyileştirmek, aynı parçayı üst üste önermemek</td></tr>
 <tr><td>Şehir ve kombin tercihin (kadın / erkek / hepsi)</td><td>Hava durumu ve sana uygun öneriler</td></tr>
 <tr><td>Bizi nereden duyduğun (sadece cevaplarsan)</td><td>Asky'yi hangi kanallardan duyurduğumuzu anlamak</td></tr>
@@ -53,7 +54,7 @@
 <tr><td>Teknik kayıtlar (IP adresi, cihaz/uygulama sürümü, istek zamanı)</td><td>Hizmetin güvenliği ve hataların giderilmesi; sunucu sağlayıcılarımız tarafından kısa süreli tutulur</td></tr>
 </tbody>
 </table></div>
-<p>Telefonunda ayrıca oturum bilgin ve uygulama tercihlerin (ör. çamaşır takibi açık mı) saklanır. Özel nitelikli kişisel veri (sağlık, biyometrik veri vb.) toplamıyoruz. Lütfen kıyafet fotoğraflarına yüzünü veya başka kişileri koyma.</p>
+<p>Telefonunda ayrıca oturum bilgin ve uygulama tercihlerin (ör. çamaşır takibi açık mı) saklanır. Özel nitelikli kişisel veri (sağlık, biyometrik veri vb.) toplamıyoruz. Üzerimde Dene fotoğrafında yüzün görünebilir; bu fotoğraf seni tanımak veya kimliğini doğrulamak için işlenmez, yalnızca kombinin giydirildiği görseli üretmek için kullanılır. Lütfen kıyafet fotoğraflarına yüzünü veya başka kişileri koyma.</p>
 
 <h2>3. Hukuki sebepler (KVKK m.5)</h2>
 <ul>
@@ -61,6 +62,7 @@
 <li><strong>Meşru menfaat (m.5/2-f):</strong> güvenlik, kötüye kullanımın önlenmesi, kullanım sınırları, hataların giderilmesi.</li>
 <li><strong>Kanuni yükümlülük (m.5/2-ç):</strong> yetkili makamların talepleri gibi zorunlu durumlar.</li>
 <li><strong>Açık rıza (m.5/1):</strong> konum izni; telefonunun izin penceresinden verirsin ve ayarlardan istediğin an geri alabilirsin.</li>
+<li><strong>Açık rıza (m.5/1 ve yurt dışı aktarım için m.9):</strong> Üzerimde Dene; özelliği ilk kullandığında uygulamadaki onay ekranıyla verirsin. Profil → Üzerimde Dene → &quot;Sil&quot; ile fotoğrafını ve denemelerini silerek istediğin an geri alırsın. Onay vermezsen yalnızca bu özellik çalışmaz, uygulamanın geri kalanı etkilenmez.</li>
 </ul>
 
 <h2>4. Konum verisi</h2>
@@ -72,7 +74,7 @@
 <thead><tr><th>Sağlayıcı</th><th>Ne için</th><th>Hangi veri</th><th>Konum</th></tr></thead>
 <tbody>
 <tr><td>Supabase</td><td>Veritabanı, fotoğraf deposu, giriş sistemi, sunucu fonksiyonları</td><td>Yukarıdaki tüm hesap ve dolap verileri</td><td>Almanya (Frankfurt)</td></tr>
-<tr><td>Google (Gemini API)</td><td>Kıyafet fotoğrafından etiket çıkarma; istersen &quot;Stüdyo görünümü&quot; (fotoğraftan ütülü, katalog tarzı görsel üretme)</td><td>Kıyafet fotoğrafı</td><td>ABD</td></tr>
+<tr><td>Google (Gemini API)</td><td>Kıyafet fotoğrafından etiket çıkarma; istersen &quot;Stüdyo görünümü&quot; (fotoğraftan ütülü, katalog tarzı görsel üretme); istersen &quot;Üzerimde Dene&quot; (seçtiğin kombini boy fotoğrafına giydirme)</td><td>Kıyafet fotoğrafı; Üzerimde Dene'de boy fotoğrafın ve kombin parçalarının görselleri</td><td>ABD</td></tr>
 <tr><td>Anthropic (Claude API)</td><td>Gemini çalışmazsa yedek kıyafet tanıma</td><td>Kıyafet fotoğrafı</td><td>ABD</td></tr>
 <tr><td>Poof</td><td>Fotoğrafın arka planını silme</td><td>Kıyafet fotoğrafı</td><td>Yurt dışı</td></tr>
 <tr><td>Photoroom (yedek)</td><td>Poof çalışmazsa arka plan silme</td><td>Kıyafet fotoğrafı</td><td>Fransa</td></tr>
@@ -82,12 +84,14 @@
 <tr><td>Apple, Google</td><td>Uygulama mağazası, konumun şehir adına çevrilmesi</td><td>Kendi gizlilik politikalarına göre</td><td>ABD</td></tr>
 </tbody>
 </table></div>
-<p>Bu sağlayıcılar fotoğrafını sadece istenen işlem için kullanır. Kıyafet tanıma ve stüdyo görünümü için Google Gemini API'nin <strong>ücretli</strong> katmanını kullanıyoruz; Google'ın ücretli hizmet koşullarına göre gönderilen içerik Google'ın ürünlerini geliştirmek veya yapay zekâ modellerini eğitmek için kullanılmaz. Google bu içeriği yalnızca kötüye kullanımı tespit etmek ve yasal yükümlülükler için sınırlı bir süre saklayabilir. Yine de kıyafet fotoğraflarına yüz, başka kişiler veya kişisel bilgi (ad, adres, belge vb.) koymamanı öneririz. Verilerini bunların dışında hiçbir kişi veya kuruma satmayız, kiralamayız, reklam amacıyla paylaşmayız. Yasal zorunluluk hâlinde yetkili makamlarla paylaşılabilir.</p>
+<p><strong>Üzerimde Dene:</strong> Boy fotoğrafın ve kombin parçalarının görselleri, yalnızca o deneme görselini üretmek için ve yalnızca sen &quot;Üzerimde dene&quot;ye bastığında Google'a (ABD) gönderilir. Bu yurt dışı aktarım, onay ekranında verdiğin açık rızana dayanır (KVKK m.9). ABD'de kişisel verilerin Türkiye'dekiyle aynı düzeyde korunmayabileceğini bilmeni isteriz. Boy fotoğrafın ve sonuçlar Supabase'deki özel depoda yalnızca senin erişebileceğin şekilde tutulur, hiçbir yerde paylaşılmaz ve başka hiçbir özellikte kullanılmaz.</p>
+<p>Bu sağlayıcılar fotoğrafını sadece istenen işlem için kullanır. Kıyafet tanıma, stüdyo görünümü ve Üzerimde Dene için Google Gemini API'nin <strong>ücretli</strong> katmanını kullanıyoruz; Google'ın ücretli hizmet koşullarına göre gönderilen içerik Google'ın ürünlerini geliştirmek veya yapay zekâ modellerini eğitmek için kullanılmaz. Google bu içeriği yalnızca kötüye kullanımı tespit etmek ve yasal yükümlülükler için sınırlı bir süre saklayabilir. Yine de kıyafet fotoğraflarına yüz, başka kişiler veya kişisel bilgi (ad, adres, belge vb.) koymamanı öneririz. Verilerini bunların dışında hiçbir kişi veya kuruma satmayız, kiralamayız, reklam amacıyla paylaşmayız. Yasal zorunluluk hâlinde yetkili makamlarla paylaşılabilir.</p>
 
 <h2>6. Saklama süresi ve silme</h2>
 <ul>
 <li>Verilerin hesabın açık olduğu sürece saklanır.</li>
 <li>Tek bir kıyafeti sildiğinde fotoğrafları ve bilgileri hemen silinir.</li>
+<li><strong>Üzerimde Dene verilerini silmek için:</strong> Profil → Üzerimde Dene → &quot;Sil&quot;. Boy fotoğrafın, bütün deneme görsellerin ve onayın hemen ve kalıcı olarak silinir. Hesabını silersen bunlar da silinir.</li>
 <li><strong>Hesabını silmek için:</strong> Profil → en altta &quot;Hesabımı sil&quot;. Hesabın, fotoğrafların, dolabın, kombinlerin, giyim geçmişin ve askıların hemen ve kalıcı olarak silinir.</li>
 <li>Sağlayıcılarımızın teknik kayıtları ve yedekleri kendi döngüleri içinde (genellikle birkaç gün ile birkaç hafta arasında) kendiliğinden silinir.</li>
 </ul>

@@ -27,7 +27,7 @@
 <body>
 <main>
 <h1>Privacy Policy and KVKK Information Notice</h1>
-<p class="muted">Asky mobile app · Last updated: 15 December 2026</p>
+<p class="muted">Asky mobile app · Last updated: 21 December 2026</p>
 
 <p>This notice explains which personal data is processed when you use the Asky app, why it is processed, who it is shared with and what your rights are. It also fulfils the duty to inform under Article 10 of Turkish Law No. 6698 on the Protection of Personal Data (&quot;KVKK&quot;).</p>
 
@@ -45,6 +45,7 @@ Contact: <a href="mailto:askyapp.support@gmail.com">askyapp.support@gmail.com</a
 <tbody>
 <tr><td>Email address and password (the password is stored in a form that cannot be reversed)</td><td>Creating your account and letting you sign in</td></tr>
 <tr><td>Photos of your clothes (original, background-removed version and, if you choose, the studio look) and clothing details (category, colour, pattern, fabric, optional brand, etc.)</td><td>Building your digital closet, recognising your clothes automatically, suggesting outfits</td></tr>
+<tr><td>The full-length photo you upload for Try On and the try-on images created from it (only if you use this feature)</td><td>Showing the outfit you picked on your own photo</td></tr>
 <tr><td>Your outfits, outfits you liked or disliked, your &quot;Wore it&quot; records, laundry status</td><td>Improving suggestions for you and not suggesting the same piece again and again</td></tr>
 <tr><td>City and outfit preference (women / men / all)</td><td>Weather and suggestions that suit you</td></tr>
 <tr><td>Where you heard about us (only if you answer)</td><td>Understanding which channels people find Asky through</td></tr>
@@ -55,7 +56,7 @@ Contact: <a href="mailto:askyapp.support@gmail.com">askyapp.support@gmail.com</a
 <tr><td>Technical logs (IP address, device/app version, request time)</td><td>Keeping the service secure and fixing errors; kept briefly by our server providers</td></tr>
 </tbody>
 </table></div>
-<p>Your sign-in session and app preferences (for example, whether laundry tracking is on) are also stored on your phone. We do not collect special categories of personal data (health, biometric data, etc.). Please do not include your face or other people in clothing photos.</p>
+<p>Your sign-in session and app preferences (for example, whether laundry tracking is on) are also stored on your phone. We do not collect special categories of personal data (health, biometric data, etc.). Your face may be visible in your Try On photo; this photo is not processed to recognise you or verify your identity, only to create the image of you wearing the outfit. Please do not include your face or other people in clothing photos.</p>
 
 <h2>3. Legal grounds (KVKK Art. 5)</h2>
 <ul>
@@ -63,6 +64,7 @@ Contact: <a href="mailto:askyapp.support@gmail.com">askyapp.support@gmail.com</a
 <li><strong>Legitimate interest (Art. 5/2-f):</strong> security, preventing abuse, usage limits, fixing errors.</li>
 <li><strong>Legal obligation (Art. 5/2-ç):</strong> mandatory cases such as requests from the authorities.</li>
 <li><strong>Explicit consent (Art. 5/1):</strong> location permission; you give it in your phone's permission window and can withdraw it in settings at any time.</li>
+<li><strong>Explicit consent (Art. 5/1, and Art. 9 for the transfer abroad):</strong> Try On; you give it on the in-app consent screen the first time you use the feature. You withdraw it at any time with Profile → Try On → &quot;Delete&quot;, which deletes your photo and try-ons. If you do not consent, only this feature is unavailable; the rest of the app is not affected.</li>
 </ul>
 
 <h2>4. Location data</h2>
@@ -74,7 +76,7 @@ Contact: <a href="mailto:askyapp.support@gmail.com">askyapp.support@gmail.com</a
 <thead><tr><th>Provider</th><th>What for</th><th>Which data</th><th>Location</th></tr></thead>
 <tbody>
 <tr><td>Supabase</td><td>Database, photo storage, sign-in system, server functions</td><td>All account and closet data above</td><td>Germany (Frankfurt)</td></tr>
-<tr><td>Google (Gemini API)</td><td>Reading tags from clothing photos; if you choose, &quot;Studio look&quot; (creating an ironed, catalogue-style image from your photo)</td><td>Clothing photo</td><td>USA</td></tr>
+<tr><td>Google (Gemini API)</td><td>Reading tags from clothing photos; if you choose, &quot;Studio look&quot; (creating an ironed, catalogue-style image from your photo); if you choose, &quot;Try On&quot; (dressing your full-length photo in the outfit you picked)</td><td>Clothing photo; for Try On, your full-length photo and the images of the outfit's pieces</td><td>USA</td></tr>
 <tr><td>Anthropic (Claude API)</td><td>Backup clothing recognition if Gemini is not working</td><td>Clothing photo</td><td>USA</td></tr>
 <tr><td>Poof</td><td>Removing the photo background</td><td>Clothing photo</td><td>Abroad</td></tr>
 <tr><td>Photoroom (backup)</td><td>Background removal if Poof is not working</td><td>Clothing photo</td><td>France</td></tr>
@@ -84,12 +86,14 @@ Contact: <a href="mailto:askyapp.support@gmail.com">askyapp.support@gmail.com</a
 <tr><td>Apple, Google</td><td>App store, turning your location into a city name</td><td>Under their own privacy policies</td><td>USA</td></tr>
 </tbody>
 </table></div>
-<p>These providers use your photo only for the requested task. For clothing recognition and the studio look we use the <strong>paid</strong> tier of the Google Gemini API; under Google's paid service terms, the content sent is not used to improve Google's products or to train AI models. Google may keep this content for a limited time only to detect abuse and for legal obligations. Even so, we recommend not including faces, other people or personal information (names, addresses, documents, etc.) in clothing photos. Apart from these, we do not sell or rent your data to anyone or share it for advertising. It may be shared with the authorities where required by law.</p>
+<p><strong>Try On:</strong> Your full-length photo and the images of the outfit's pieces are sent to Google (USA) only to create that try-on image, and only when you tap &quot;Try it on me&quot;. This transfer abroad is based on the explicit consent you give on the consent screen (KVKK Art. 9). Please be aware that personal data in the USA may not be protected to the same level as in Türkiye. Your full-length photo and the results are kept in a private Supabase storage that only you can access, are never shared and are not used for any other feature.</p>
+<p>These providers use your photo only for the requested task. For clothing recognition, the studio look and Try On we use the <strong>paid</strong> tier of the Google Gemini API; under Google's paid service terms, the content sent is not used to improve Google's products or to train AI models. Google may keep this content for a limited time only to detect abuse and for legal obligations. Even so, we recommend not including faces, other people or personal information (names, addresses, documents, etc.) in clothing photos. Apart from these, we do not sell or rent your data to anyone or share it for advertising. It may be shared with the authorities where required by law.</p>
 
 <h2>6. How long we keep data, and deletion</h2>
 <ul>
 <li>Your data is kept for as long as your account is open.</li>
 <li>When you delete a single item, its photos and details are deleted immediately.</li>
+<li><strong>To delete your Try On data:</strong> Profile → Try On → &quot;Delete&quot;. Your full-length photo, all try-on images and your consent are deleted immediately and permanently. They are also deleted if you delete your account.</li>
 <li><strong>To delete your account:</strong> Profile → &quot;Delete my account&quot; at the very bottom. Your account, photos, closet, outfits, wear history and hangers are deleted immediately and permanently.</li>
 <li>Technical logs and backups at our providers are deleted automatically within their own cycles (usually between a few days and a few weeks).</li>
 </ul>
